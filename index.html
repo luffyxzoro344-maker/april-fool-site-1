@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Loading...</title>
+</head>
+<body style="text-align:center;margin-top:20%;">
+<h2 id="text">Please wait...</h2>
+
+<script>
+let steps=["Checking...","Loading...","Almost done..."];
+let i=0;
+
+function next(){
+if(i<steps.length){
+document.getElementById("text").innerHTML=steps[i];
+i++;
+setTimeout(next,1500);
+}else{
+document.body.innerHTML="<h1>APRIL FOOL DUMBIES 😂</h1>";
+}
+}
+setTimeout(next,1500);
+</script>
+
+</body>
+</html>
